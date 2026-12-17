@@ -1,0 +1,1 @@
+Tell me the names of 3 movies whose soundtrack was composed by {composer}.
